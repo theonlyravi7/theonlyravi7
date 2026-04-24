@@ -1,16 +1,44 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Ravishankar</h1>
+<h3 align="center">Diploma CSE Student | Future Tech Innovator 🚀</h3>
 
-<!--
-**theonlyravi7/theonlyravi7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🧠 About Me
+- 🎓 Diploma in Computer Science Engineering
+- 💻 Passionate about Coding & Technology
+- 🚀 Future Goal: Build my own AI Startup
+- 📚 Currently Learning: Web Development & Programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ⚡ Skills
+- 💡 Programming: C
+- 🌐 Web: HTML, CSS
+- 🛠 Tools: Git, GitHub
+
+---
+
+## 📈 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=theonlyravi7&show_icons=true&theme=radical)
+
+---
+
+## 🔥 Streak Stats
+![Streak](https://streak-stats.demolab.com?user=theonlyravi7&theme=radical)
+
+---
+
+## 🌐 Connect with Me
+- 📧 Email: ravishankar7236355@gmail.com
+- 📱 Instagram: theonlyravi7
+
+---
+
+## 🚀 Projects
+- 🔹 Portfolio Website (Coming Soon)
+- 🔹 AI Based App (Future Project)
+
+---
+
+## 💭 Quote
+"Code. Learn. Build. Repeat."
