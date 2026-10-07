@@ -12,7 +12,7 @@
 ---
 
 ## ⚡ Skills
-- 💡 Programming: C
+- 💡 Programming: C,Python
 - 🌐 Web: HTML, CSS
 - 🛠 Tools: Git, GitHub
 
